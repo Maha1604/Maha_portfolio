@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Portfolio Color Palette */
+:root {
+  --cream: #EEE8DF;
+  --beige: #C9C6B0;
+  --midnight-indigo: #191970;
+}
+
 * {
   scroll-behavior: smooth;
 }
@@ -10,6 +17,9 @@ body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
+  background-color: var(--cream);
+  color: var(--midnight-indigo);
+  font-family: Arial, sans-serif;
 }
 
 @keyframes fade-in {
